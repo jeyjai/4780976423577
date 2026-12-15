@@ -1,0 +1,14 @@
+{
+	"format": 1,
+	"id": "midnight-dusk.theme",
+	"name": "Midnight Dusk",
+	"description": "Dark purple theme with a pink accent. Converted from the Aliucord theme by Riyu.",
+	"author": "Riyu",
+	"version": "1.0.0",
+	"dependencies": {
+		"valenced.api": { "version": ">=1 <2" },
+		"discord": { "version": "*" },
+		"valenced.api.themes": { "version": ">=1 <2" }
+	},
+	"dist": { "script": "index.js" }
+}
