@@ -1,0 +1,215 @@
+{
+  "name": "Midnight Dusk",
+  "description": "Dark purple theme with a pink accent. Converted from the Aliucord theme by Riyu.",
+  "authors": [
+    {
+      "name": "Riyu",
+      "id": ""
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#FEE9F2",
+      "#FEE9F2",
+      "#FEE9F2"
+    ],
+    "HEADER_SECONDARY": [
+      "#FDE3EE",
+      "#FDE3EE",
+      "#FDE3EE"
+    ],
+    "TEXT_NORMAL": [
+      "#FEE9F2",
+      "#FEE9F2",
+      "#FEE9F2"
+    ],
+    "TEXT_MUTED": [
+      "#A89AA3",
+      "#A89AA3",
+      "#A89AA3"
+    ],
+    "TEXT_LINK": [
+      "#F02475",
+      "#F02475",
+      "#F02475"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#F02475",
+      "#F02475",
+      "#F02475"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F02475",
+      "#F02475",
+      "#F02475"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FEE9F2",
+      "#FEE9F2",
+      "#FEE9F2"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7A5A6B",
+      "#7A5A6B",
+      "#7A5A6B"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#16151D",
+      "#16151D",
+      "#16151D"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#16151D",
+      "#16151D",
+      "#16151D"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#F02475",
+      "#F02475",
+      "#F02475"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#16151D",
+      "#16151D",
+      "#16151D"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#F024750D",
+      "#F024750D",
+      "#F024750D"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#F024751A",
+      "#F024751A",
+      "#F024751A"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#F0247526",
+      "#F0247526",
+      "#F0247526"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#F0247533",
+      "#F0247533",
+      "#F0247533"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#F0247526",
+      "#F0247526",
+      "#F0247526"
+    ],
+    "BG_BACKDROP": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#16151D",
+      "#16151D",
+      "#16151D"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#201F27",
+      "#201F27",
+      "#201F27"
+    ],
+    "CHANNEL_ICON": [
+      "#F02475",
+      "#F02475",
+      "#F02475"
+    ],
+    "CHAT_BACKGROUND": [
+      "#16151D",
+      "#16151D",
+      "#16151D"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
+      "#A89AA3",
+      "#A89AA3",
+      "#A89AA3"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#2B2933",
+      "#2B2933",
+      "#2B2933"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#2B2933",
+      "#2B2933",
+      "#2B2933"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#2B2933",
+      "#2B2933",
+      "#2B2933"
+    ],
+    "MENTION_BACKGROUND": [
+      "#F0247534",
+      "#F0247534",
+      "#F0247534"
+    ]
+  },
+  "rawColors": {
+    "BRAND_230": "#F02475",
+    "BRAND_260": "#F02475",
+    "BRAND_360": "#F02475",
+    "BRAND_500": "#F02475",
+    "BRAND_530": "#FBBDD6",
+    "BRAND_560": "#FEE9F2",
+    "BRAND_600": "#F02475",
+    "GREEN_360": "#FDDEEB",
+    "PRIMARY_100": "#FEE9F2",
+    "PRIMARY_230": "#F02475",
+    "PRIMARY_300": "#F02475",
+    "PRIMARY_360": "#F02475",
+    "PRIMARY_400": "#F02475",
+    "PRIMARY_460": "#2B2933",
+    "PRIMARY_500": "#0F0E14",
+    "PRIMARY_560": "#201F27",
+    "PRIMARY_600": "#16151D",
+    "PRIMARY_630": "#201F27",
+    "PRIMARY_645": "#2B2933",
+    "PRIMARY_660": "#201F27",
+    "PRIMARY_700": "#16151D",
+    "PRIMARY_800": "#16151D",
+    "PLUM_1": "#FEE9F2",
+    "PLUM_3": "#F02475",
+    "PLUM_6": "#A89AA3",
+    "PLUM_9": "#C9B3BE",
+    "PLUM_10": "#C9B3BE",
+    "PLUM_11": "#201F27",
+    "PLUM_13": "#2B2933",
+    "PLUM_17": "#2B2933",
+    "PLUM_18": "#201F27",
+    "PLUM_19": "#201F27",
+    "PLUM_20": "#16151D",
+    "PLUM_22": "#2B2933",
+    "WHITE_500": "#FEE9F2"
+  }
+}
