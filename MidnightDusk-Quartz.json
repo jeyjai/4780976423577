@@ -1,0 +1,147 @@
+{
+  "name": "Midnight Dusk Quartz",
+  "description": "Roze Quartz layout with Midnight Dusk colors and a pink accent.",
+  "authors": [
+    {
+      "name": "Riyu",
+      "id": ""
+    },
+    {
+      "name": "Matt",
+      "id": "755950362342457384"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_ACCENT": [
+      "#F02475"
+    ],
+    "CHANNEL_ICON": [
+      "#F02475"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#F02475"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F02475"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#F02475"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#F02475"
+    ],
+    "TEXT_LINK": [
+      "#F02475"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#16151D"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#16151D"
+    ],
+    "CHAT_BACKGROUND": [
+      "#16151D"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#16151D"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#201F27"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#201F27"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#201F27"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#201F27"
+    ],
+    "HOME_BACKGROUND": [
+      "#201F27"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#201F27"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#201F27"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#201F27"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#201F27"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#201F27"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#201F27"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#F024751F"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#F024753B"
+    ],
+    "HEADER_PRIMARY": [
+      "#FEE9F2"
+    ],
+    "HEADER_SECONDARY": [
+      "#FDE3EE"
+    ],
+    "TEXT_NORMAL": [
+      "#FEE9F2"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#b6b6b6"
+    ],
+    "TEXT_MUTED": [
+      "#6e6a86"
+    ],
+    "TEXT_DANGER": [
+      "#eb6f92"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_600": "#16151D",
+    "PRIMARY_630": "#201F27",
+    "PRIMARY_660": "#201F27",
+    "PRIMARY_700": "#16151D",
+    "PRIMARY_800": "#16151D",
+    "BRAND_260": "#F02475",
+    "BRAND_360": "#F02475",
+    "BRAND_500": "#F02475",
+    "BRAND_560": "#F02475",
+    "YELLOW_300": "#F02475",
+    "RED_400": "#F02475"
+  },
+  "plus": {
+    "version": "0",
+    "iconpack": "rosiecord-plumpy",
+    "icons": {
+      "ic_new_pins": [
+        "#F02475"
+      ],
+      "StatusStreaming": [
+        "#7e64fb"
+      ],
+      "StatusMobileOnline": [
+        "#3BA55B"
+      ],
+      "StatusIdle": [
+        "#ffd401"
+      ],
+      "StatusDND": [
+        "#ab203a"
+      ],
+      "StatusOffline": [
+        "#52464f"
+      ],
+      "StatusOnline": [
+        "#3BA55B"
+      ]
+    }
+  },
+  "spec": 2
+}
